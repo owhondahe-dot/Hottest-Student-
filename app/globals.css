@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+:root { color-scheme: dark; --bg:#0a0a0a; --panel:#111114; --line:rgba(255,255,255,.09); --pink:#ff0080; --purple:#7c3aed; --cyan:#00e5ff; --gold:#ffd700; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:#f8f7fb; font-family:Arial, Helvetica, sans-serif; background-image:radial-gradient(ellipse at 75% -20%,rgba(124,58,237,.18),transparent 40%),radial-gradient(ellipse at 0% 40%,rgba(255,0,128,.07),transparent 32%); }
+a { color:inherit; text-decoration:none; }
+button,input,textarea,select { font:inherit; }
+::selection { background:rgba(255,0,128,.35); }
+.glass { background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025)); border:1px solid var(--line); backdrop-filter:blur(18px); }
+.gradient-text { background:linear-gradient(95deg,#ff0080 0%,#ff7ac4 45%,#00e5ff 100%); -webkit-background-clip:text; color:transparent; }
+.glow { box-shadow:0 0 34px rgba(255,0,128,.17); }
+.btn-primary { background:linear-gradient(100deg,#ff0080,#9f28dc); color:white; border:0; border-radius:12px; font-weight:750; transition:transform .2s,box-shadow .2s; box-shadow:0 8px 26px rgba(255,0,128,.22); }
+.btn-primary:hover { transform:translateY(-2px); box-shadow:0 10px 32px rgba(255,0,128,.35); }
